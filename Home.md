@@ -14,4 +14,12 @@ http://promotion.zuimeia.com/promotion/query/
 GET/POST
 ````
 #### 1.4 接口请求入参
+参数 | 必选 | 类型 | 备注 |  
+-|-|-|-
+appid | YES | String | 推广应用在 iTunes 中的 appid |
+idfa | YES | String | 设备 IDFA |
+ip | NO | String | 设备IP地址 |
+device | NO | String | 手机机型 |
+os | NO | String | iOS 系统版本 |
+kid | NO | String | 优化关键词 |
 
