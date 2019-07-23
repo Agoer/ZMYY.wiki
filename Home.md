@@ -71,7 +71,7 @@ device | YES | String | 手机机型 |
 os | YES | String | iOS 系统版本 |
 kid | NO | String | 优化关键词,必传 |
 
-<font color=#00ffff>kid 未必填字段。会有2天的过渡期，后面会强制必填</font>
+2019.7.23 修改： `kid 修改为 必传字段。会有2天的过渡期，后面会强制必传`。
 
 #### 1.5 接口返回数据
 ##### result：接口调用是否成功，1成功 0失败。
