@@ -69,7 +69,7 @@ source | YES | String | 请联系我方获取 |
 ip | YES | String | 设备IP地址 |
 device | YES | String | 手机机型 |
 os | YES | String | iOS 系统版本 |
-kid | NO | String | 优化关键词,必传 |
+kid | YES | String | 优化关键词,必传 |
 
 2019.7.23 修改： `kid 修改为 必传字段。会有2天的过渡期，后面会强制必传`。
 
