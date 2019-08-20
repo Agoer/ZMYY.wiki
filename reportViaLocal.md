@@ -62,6 +62,7 @@ GET
 -|-|-|-
 appid | YES | String | 推广应用在 iTunes 中的 appid |
 idfa | YES | String | 设备 IDFA |
+source | YES | String | 请联系我方获取 |
 ip | YES | String | 设备IP地址 |
 device | YES | String | 手机机型 |
 os | YES | String | iOS 系统版本 |
