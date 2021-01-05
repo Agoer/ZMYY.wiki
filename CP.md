@@ -20,7 +20,7 @@ GET/POST
 参数 | 必选 | 类型 | 备注 |  
 -|-|-|-
 appid | YES | String | 推广应用在 iTunes 中的 appid |
-idfa | YES | String | 设备 IDFA |
+idfa | YES | String | 设备 IDFA ，示例："{idfa},{idfa}", 批量 idfa 以逗号隔开|
 source | YES | String | 广告商标识，default:zmyy |
 
 #### 1.5 接口返回数据
